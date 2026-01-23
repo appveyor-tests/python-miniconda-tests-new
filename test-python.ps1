@@ -25,10 +25,7 @@ function CheckPython($path) {
 }
 
 
-CheckPython 'C:\Python27'
-CheckPython 'C:\Python27-x64'
-CheckPython 'C:\Python38'
-CheckPython 'C:\Python38-x64'
+
 CheckPython 'C:\Python39'
 CheckPython 'C:\Python39-x64'
 CheckPython 'C:\Python310'
