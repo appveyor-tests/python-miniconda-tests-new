@@ -9,12 +9,4 @@ function CheckMiniconda($path) {
 
 CheckMiniconda 'C:\Miniconda'
 CheckMiniconda 'C:\Miniconda-x64'
-CheckMiniconda 'C:\Miniconda3'
-CheckMiniconda 'C:\Miniconda3-x64'
-CheckMiniconda 'C:\Miniconda35'
-CheckMiniconda 'C:\Miniconda35-x64'
-CheckMiniconda 'C:\Miniconda36'
-CheckMiniconda 'C:\Miniconda36-x64'
-CheckMiniconda 'C:\Miniconda37'
-CheckMiniconda 'C:\Miniconda37-x64'
-CheckMiniconda 'C:\Miniconda38-x64'
+
